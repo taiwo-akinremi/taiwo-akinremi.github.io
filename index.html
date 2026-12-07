@@ -6,21 +6,88 @@
 <meta name="description" content="Taiwo Peter Akinremi researches the cyber resilience of critical infrastructure at the University of Cincinnati.">
 <title>Taiwo Peter Akinremi | Academic Profile</title>
 <style>
-:root{color-scheme:light;--paper:#f6faf9;--ink:#112a32;--muted:#47616a;--accent:#00645c;--line:#c9dad8;--surface:#fff}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.17em}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{width:min(67rem,calc(100% - 2.5rem));margin:auto}
-header{border-bottom:1px solid var(--line);background:var(--surface)}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;flex-wrap:wrap}header strong{font-size:1.05rem}nav{display:flex;gap:.6rem 1.25rem;flex-wrap:wrap}nav a{font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
-.hero{padding:clamp(3rem,8vw,6rem) 0 3rem;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(13rem,.36fr);gap:2rem;align-items:end}
-h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.06}h1{font-size:clamp(2.6rem,7vw,5.1rem);letter-spacing:-.055em}h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em}h3{font-size:1.13rem;line-height:1.4}.role,.meta{color:var(--muted);margin-top:.7rem}.lead{font-size:1.15rem;max-width:39rem;margin-top:1.35rem}.affiliation{padding:1rem 0 1rem 1.15rem;border-left:3px solid var(--accent);color:var(--muted)}.affiliation strong{display:block;color:var(--ink)}.affiliation a{display:inline-block;margin-top:.5rem}
-section:not(.hero){display:grid;grid-template-columns:minmax(0,.34fr) minmax(0,1fr);gap:1.5rem 2rem;padding:2.7rem 0;border-bottom:1px solid var(--line)}.entries article+article{border-top:1px solid var(--line);padding-top:1rem;margin-top:1rem}.entries article p{margin-top:.35rem}.entries p+p{margin-top:.85rem}footer{padding:1.4rem 0;color:var(--muted)}
-@media(max-width:42rem){.hero,section:not(.hero){grid-template-columns:1fr}.hero{gap:1rem}.affiliation{padding-block:.35rem}nav a{padding-block:.25rem}}
-h4{font-size:1.05rem;margin:.6rem 0 0;line-height:1.4}.publication-group{margin-top:1.75rem}.entries article+p{margin-top:1.2rem}
-li+li{margin-top:.5rem}ul{padding-left:1.25rem;margin:.6rem 0 0}
+:root {
+  color-scheme: dark;
+  --paper: #0c1521;
+  --panel: #132131;
+  --ink: #f4f6fa;
+  --muted: #b6c4d2;
+  --accent: #8ce4da;
+  --line: #2c4054;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 75% 0%, #182e43, transparent 43rem), var(--paper);
+  color: var(--ink);
+  font: 1rem/1.7 system-ui, sans-serif;
+}
+a { color: var(--accent); text-underline-offset: .22em; }
+a:hover { color: #d2fff9; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.wrap { width: min(74rem, calc(100% - 3rem)); margin-inline: auto; }
+header { background: #0c1521; border-bottom: 1px solid var(--line); }
+header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: .55rem 2rem; padding-block: 1rem;
+}
+header strong { font-size: .95rem; }
+nav { display: flex; flex-wrap: wrap; gap: .15rem 1.2rem; }
+nav a { padding-block: .35rem; color: var(--muted); font-size: .9rem; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.hero {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
+  gap: clamp(1.75rem, 5vw, 4.5rem); align-items: center;
+  padding-block: clamp(2.8rem, 8vw, 6.2rem);
+  border-bottom: 1px solid var(--line);
+}
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.08; }
+h1 { font-size: clamp(2.7rem, 6vw, 5.2rem); letter-spacing: -.05em; text-wrap: balance; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.85rem); letter-spacing: -.035em; }
+h3 { font-size: 1.12rem; line-height: 1.45; }
+h4 { font-size: 1.04rem; margin: .65rem 0 0; line-height: 1.45; }
+.role { color: var(--accent); margin-top: .8rem; font-weight: 600; }
+.meta { color: var(--muted); margin-top: .5rem; }
+.lead { font-size: clamp(1rem, 1.6vw, 1.15rem); margin-top: 1.2rem; color: var(--muted); }
+.affiliation { margin-top: 1.5rem; padding-left: 1rem; border-left: 2px solid var(--accent); color: var(--muted); }
+.affiliation strong { display: block; color: var(--ink); }
+.affiliation a { display: inline-block; margin-top: .25rem; }
+.hero-image img {
+  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  border: 1px solid #486174; border-radius: 1rem;
+  background: var(--panel); box-shadow: 0 22px 52px #0005;
+}
+.hero-image figcaption { color: var(--muted); font-size: .82rem; margin-top: .65rem; }
+section:not(.hero) {
+  display: grid; grid-template-columns: minmax(0, .36fr) minmax(0, 1fr);
+  gap: 1.25rem 2rem; padding-block: clamp(2rem, 5vw, 3.7rem);
+  border-bottom: 1px solid var(--line);
+}
+.entries { min-width: 0; }
+.entries article + article { border-top: 1px solid var(--line); padding-top: 1rem; margin-top: 1rem; }
+.entries article p { margin-top: .35rem; }
+.entries p + p { margin-top: .85rem; }
+.entries article + p { margin-top: 1.2rem; }
+.publication-group { margin-top: 1.75rem; }
+#projects .entries { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .9rem; }
+#projects .entries article { margin: 0; padding: 1.1rem; border: 1px solid var(--line); border-radius: .7rem; background: var(--panel); }
+li + li { margin-top: .5rem; }
+ul { padding-left: 1.25rem; margin: .6rem 0 0; }
+footer { padding-block: 1.4rem; color: var(--muted); }
+@media (max-width: 48rem) {
+  .hero, section:not(.hero) { grid-template-columns: 1fr; }
+  .hero-image { max-width: 40rem; }
+}
+@media (max-width: 28rem) {
+  .wrap { width: calc(100% - 2rem); }
+}
 </style>
 </head>
 <body>
 <header><div class="wrap"><strong>Taiwo Peter Akinremi</strong><nav aria-label="Primary"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#service">Service</a><a href="#talks">Talks</a><a href="#recognition">Recognition</a></nav></div></header>
 <main class="wrap">
-<section class="hero" aria-labelledby="profile"><div><h1 id="profile">Taiwo Peter Akinremi</h1><p class="role">PhD candidate in Information Technology</p><p class="lead">I study how critical infrastructure maintains essential services during cyber disruptions and how operators can assess when service has recovered. My research focuses on advancing the scientific understanding of cyber resilience in critical infrastructure.</p></div><aside class="affiliation"><strong>University of Cincinnati</strong>School of Information Technology<br><a href="https://scholar.google.com/citations?user=sWiH_acAAAAJ&amp;hl=en">Google Scholar</a><br><a href="https://github.com/taiwo-akinremi">GitHub profile</a></aside></section>
+<section class="hero" aria-labelledby="profile"><div><h1 id="profile">Taiwo Peter Akinremi</h1><p class="role">PhD candidate in Information Technology</p><p class="lead">I study how critical infrastructure maintains essential services during cyber disruptions and how operators can assess when service has recovered. My research focuses on advancing the scientific understanding of cyber resilience in critical infrastructure.</p><div class="affiliation"><strong>University of Cincinnati</strong>School of Information Technology<br><a href="https://scholar.google.com/citations?user=sWiH_acAAAAJ&amp;hl=en">Google Scholar</a><br><a href="https://github.com/taiwo-akinremi">GitHub profile</a></div></div><figure class="hero-image"><img src="water-treatment-hero.webp" alt="Aerial view of circular clarifiers and rectangular basins at an illustrative water treatment facility" fetchpriority="high"><figcaption>Illustration of a fictional water treatment facility</figcaption></figure></section>
 <section id="research"><h2>Research</h2><div class="entries"><p>I use system dynamics, network science, and industrial control system testbeds to study how a disruption changes physical processes, how component dependencies shape the resulting impact, and which measures distinguish restored service from rebuilt reserves.</p><p>My research examines how critical infrastructure design, especially water and wastewater, influences cyber resilience. I also study how utilities can use evidence from models and testbeds to prioritize safeguards and improve recovery planning.</p></div></section>
 <section id="publications"><h2>Publications</h2><div class="entries">
 <h3>Published papers and chapters</h3>
